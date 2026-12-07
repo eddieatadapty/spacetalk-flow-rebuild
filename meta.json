@@ -1,0 +1,83 @@
+{
+ "app": "Spacetalk",
+ "domain": "spacetalk.co",
+ "page": "https://eddieatadapty.github.io/spacetalk-flow-rebuild/",
+ "flows": [
+  {
+   "channel": "Meta",
+   "ad": "The Geo gives your kid the freedom to explore while keeping you connected. Discover the newest member of the Spacetalk family today!",
+   "headline": "Your Geo is here. Let’s get it talking to you.",
+   "asks": "What will Ruby do on her own first?",
+   "paywall_opens_on": "the 30 Days 1GB watch plan, $17.99 per month",
+   "note": "Home, School and the route set on the map before any plan"
+  },
+  {
+   "channel": "Meta (JB Hi-Fi NZ, retailer ad)",
+   "ad": "Spacetalk Adventurer 2 Kids Video Smartwatch 4g",
+   "headline": "Let’s connect it before the first call.",
+   "asks": "Who should be able to call Ruby?",
+   "paywall_opens_on": "Spacetalk Plus, NZ$8.99 a month",
+   "note": "the watch’s contacts and SOS order ready before any price"
+  },
+  {
+   "channel": "Website",
+   "ad": "Try Spacetalk for Free",
+   "headline": "Stay connected safely, without social media.",
+   "asks": "Who are you keeping close?",
+   "paywall_opens_on": "Spacetalk Mobile 15 GB, $18.75 a month for the first 3 months",
+   "note": "the family’s Space made free, with invites"
+  }
+ ],
+ "today": {
+  "text": "every family follows the same setup: phone number and email, profile, permissions, then Membership → Activate SIM before pairing",
+  "source": "help_centre"
+ },
+ "prices": {
+  "watch_plan": "$17.99 per 30 days (AU)",
+  "plus": "NZ$8.99 a month",
+  "mobile_15gb": "$18.75 a month for 3 months, then $25",
+  "trial": "none",
+  "source": "spacetalk.co Watch Plans and Mobile Plans; Spacetalk Help Centre app subscription costs; App Store In-App Purchases (NZ)"
+ },
+ "ads_link_to": "spacetalk.co/products/spacetalk-geo-smartwatch (all 3 active Spacetalk Meta ads, 7 December 2026)",
+ "rebuild": "each arrival gets its own first launch: one question, the child’s places or contacts (or the family’s Space) set before any plan, one plan that fits their watch or phone, the account after the setup, and a reminder if they close",
+ "ideas": [
+  {
+   "n": 1,
+   "title": "Ask one question that fits who arrived",
+   "screen": "One question",
+   "outcome": "plans started +10–15%"
+  },
+  {
+   "n": 2,
+   "title": "Set up her places before any plan",
+   "screen": "First win",
+   "outcome": "plans started +10–20%"
+  },
+  {
+   "n": 3,
+   "title": "Name what the plan switches on",
+   "screen": "Paywall",
+   "outcome": "plans started +5–15%"
+  },
+  {
+   "n": 4,
+   "title": "One plan, the right one for their SIM",
+   "screen": "Paywall",
+   "outcome": "plans started +5–10%"
+  },
+  {
+   "n": 5,
+   "title": "If they close, keep the setup and remind them tonight",
+   "screen": "If they close",
+   "outcome": "plans started +3–8%"
+  }
+ ],
+ "outcome": {
+  "plans_started": "+10–20%"
+ },
+ "languages": [
+  "EN"
+ ],
+ "url": "https://eddieatadapty.github.io/spacetalk-flow-rebuild/"
+}
